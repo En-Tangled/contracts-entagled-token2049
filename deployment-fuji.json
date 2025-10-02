@@ -1,0 +1,12 @@
+{
+  "address": "0x6fD65aE833C9679cBC571581CE0f5Cd73D565796",
+  "network": "fuji",
+  "chainId": 43113,
+  "deployer": "0x25FE6F74131e9d92FeB849F96427a9e7967A6b24",
+  "timestamp": "2025-10-01T19:51:43.338Z",
+  "transactionHash": "0x453d762a0e73d664960087388e43ebfb3de16cf5c1a3ee3d63b3da154d59f7c1",
+  "platformFee": "1000",
+  "contractName": "MeetingAuction",
+  "creatorTokenFactory": "0x2998cce24136B16765f2c265313452Dd2C8Fa72E",
+  "creatorPoolManager": "0x1b007BCf16A74322D591262d20CEfB3c1594bDBe"
+}

@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "EnumerableSet",
+  "sourceName": "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea26469706673582212203b647a389fe10a55307dfdd488fea090c1d91b9c3e1a614fcc610bf8fc083e6564736f6c63430008130033",
+  "deployedBytecode": "0x600080fdfea26469706673582212203b647a389fe10a55307dfdd488fea090c1d91b9c3e1a614fcc610bf8fc083e6564736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
