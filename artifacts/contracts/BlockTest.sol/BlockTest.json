@@ -1,0 +1,57 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "BlockTest",
+  "sourceName": "contracts/BlockTest.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "getBlockNumber",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "lastBlockNumber",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "lastBlockNumberPlusTen",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "recordBlock",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080806040523461001657610108908161001c8239f35b600080fdfe6080806040526004361015601257600080fd5b600090813560e01c9081631b1927e21460b4575080632552317c14609957806342cbb15c146080576352ce4ade14604857600080fd5b34607d5780600319360112607d57438155600a430180431160695760015580f35b634e487b7160e01b82526011600452602482fd5b80fd5b5034607d5780600319360112607d576020604051438152f35b5034607d5780600319360112607d5760209054604051908152f35b90503460ce578160031936011260ce576020906001548152f35b5080fdfea2646970667358221220e47cdbb2db32d26939f82eef5c9c279eed41598ff7965c208e3ebb2318e2290064736f6c63430008130033",
+  "deployedBytecode": "0x6080806040526004361015601257600080fd5b600090813560e01c9081631b1927e21460b4575080632552317c14609957806342cbb15c146080576352ce4ade14604857600080fd5b34607d5780600319360112607d57438155600a430180431160695760015580f35b634e487b7160e01b82526011600452602482fd5b80fd5b5034607d5780600319360112607d576020604051438152f35b5034607d5780600319360112607d5760209054604051908152f35b90503460ce578160031936011260ce576020906001548152f35b5080fdfea2646970667358221220e47cdbb2db32d26939f82eef5c9c279eed41598ff7965c208e3ebb2318e2290064736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

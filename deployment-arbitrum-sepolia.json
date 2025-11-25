@@ -1,0 +1,11 @@
+{
+  "network": "arbitrumSepolia",
+  "chainId": 421614,
+  "deployer": "0x25FE6F74131e9d92FeB849F96427a9e7967A6b24",
+  "timestamp": "2025-11-25T07:25:43.649Z",
+  "contracts": {
+    "MeetingAuction": "0x0Eca91548050C196604Eed57f0e79baAb31ce23b",
+    "CreatorTokenFactory": "0x558915D09d506a38958651C743a31f1a2818A15D",
+    "CreatorPoolManager": "0x48353b2E4849F1b86A3e827BE118809DdD2c662a"
+  }
+}
